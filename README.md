@@ -1,5 +1,21 @@
 # Relevance Builder Kit
 
+> [!WARNING]
+> **This kit is no longer maintained.** Please don't start new work from it.
+>
+> Connect to Relevance AI through the official Relevance AI MCP server instead. For Claude Code, the recommended route is the Relevance AI plugin, which bundles the MCP server with built-in skills for agents, tools, workforces, triggers and evaluations:
+>
+> ```bash
+> claude plugin marketplace add RelevanceAI/cc-plugin
+> claude plugin install relevance-ai@cc-plugin
+> ```
+>
+> Then run `/mcp` inside Claude Code and authenticate the `relevance-ai` server.
+>
+> Setup docs: [MCP server](https://relevanceai.com/docs/integrations/mcp/mcp-server) and [Claude Code](https://relevanceai.com/docs/integrations/mcp/claude-code).
+>
+> The content below is kept for reference only and may be out of date.
+
 A Claude Code workspace for building production-grade agents on Relevance AI -- pre-wired to the official Relevance AI prod MCP server at `mcp.relevanceai.com`, with opinionated build patterns and platform mechanics baked in.
 
 **New here?** Run `bash setup.sh` from the kit root once -- it's an interactive script that walks you through everything. [docs/getting-started.md](docs/getting-started.md) is the long-form walkthrough if you want more context.
