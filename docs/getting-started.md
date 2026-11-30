@@ -1,5 +1,10 @@
 # Getting Started
 
+> [!WARNING]
+> **This kit is no longer maintained.** Use the official Relevance AI MCP server instead. For Claude Code, install the Relevance AI plugin, which bundles the MCP server with built-in skills for agents, tools, workforces, triggers and evaluations. See the [MCP setup docs](https://relevanceai.com/docs/integrations/mcp/mcp-server) and [../README.md](../README.md) for the install commands.
+>
+> This guide is kept for reference only and may be out of date.
+
 This guide walks you through setting up the Relevance Builder Kit and getting oriented. Target: set up and oriented in under an hour. Setup itself takes 5-10 minutes; the next 30 are spent reading the build patterns and the example build before you write any code. Time-to-first-deployed-agent is two to four hours for a simple use case, not 30 minutes. The goal of orientation is to make those hours productive.
 
 ## What This Kit Is
